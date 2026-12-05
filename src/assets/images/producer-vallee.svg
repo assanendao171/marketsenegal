@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <linearGradient id="skyVal" x1="0" y1="0" x2="0" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FEF3C7"/>
+      <stop offset="48%" stop-color="#FDE68A" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#D8EFE0"/>
+    </linearGradient>
+    <linearGradient id="riverGrad" x1="0" y1="320" x2="800" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#60A5FA" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#256346" stop-opacity="0.55"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#skyVal)"/>
+  <!-- Golden sun -->
+  <circle cx="620" cy="145" r="72" fill="#F5B027" opacity="0.75"/>
+  <!-- River Valley horizon -->
+  <path d="M0 325 Q250 300 490 325 T800 315 L800 385 L0 385 Z" fill="url(#riverGrad)"/>
+  <!-- Golden rice & millet fields -->
+  <path d="M0 365 Q240 338 510 365 T800 355 L800 600 L0 600 Z" fill="#E09214" opacity="0.28"/>
+  <path d="M0 410 Q280 380 560 415 T800 400 L800 600 L0 600 Z" fill="#1D4F38"/>
+  <path d="M0 470 Q240 445 520 475 T800 460 L800 600 L0 600 Z" fill="#112E21"/>
+  <!-- Grain stalks foreground -->
+  <g stroke="#F5B027" stroke-width="3" stroke-linecap="round" opacity="0.75">
+    <path d="M90 580 Q105 460 135 375"/>
+    <path d="M135 580 Q150 470 175 395"/>
+    <path d="M675 580 Q660 465 630 380"/>
+    <path d="M715 580 Q700 475 675 400"/>
+  </g>
+  <!-- Stylized respected cereal farmer silhouette holding grain sheaf -->
+  <g transform="translate(305, 160)">
+    <!-- Sun hat -->
+    <ellipse cx="95" cy="48" rx="58" ry="14" fill="#D9A86A"/>
+    <path d="M62 46 C66 20 124 20 128 46 Z" fill="#C89352"/>
+    <!-- Head & shoulders -->
+    <circle cx="95" cy="70" r="23" fill="#5C3824"/>
+    <path d="M35 124 C45 104 145 104 155 124 L172 300 H18 Z" fill="#F3F6F2"/>
+    <path d="M65 112 L95 142 L125 112" stroke="#1D4F38" stroke-width="6" fill="none"/>
+    <!-- Sheaf of golden millet/rice -->
+    <g transform="translate(115, 165) rotate(14)">
+      <path d="M0 110 L22 0 L42 110 Z" fill="#E09214"/>
+      <ellipse cx="14" cy="18" rx="7" ry="20" fill="#F5B027"/>
+      <ellipse cx="28" cy="12" rx="7" ry="20" fill="#F5B027"/>
+      <rect x="6" y="70" width="32" height="8" rx="3" fill="#1D4F38"/>
+    </g>
+  </g>
+</svg>

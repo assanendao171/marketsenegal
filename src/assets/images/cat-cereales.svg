@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <linearGradient id="bgCer" x1="0" y1="0" x2="800" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFBEB"/>
+      <stop offset="55%" stop-color="#F8F3E1"/>
+      <stop offset="100%" stop-color="#EDE2C4"/>
+    </linearGradient>
+    <linearGradient id="woodCer" x1="0" y1="400" x2="800" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9A6B42"/>
+      <stop offset="100%" stop-color="#6B4423"/>
+    </linearGradient>
+    <linearGradient id="bowlWood" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#784724"/>
+      <stop offset="100%" stop-color="#4A2912"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bgCer)"/>
+  <circle cx="650" cy="115" r="140" fill="#FDE68A" opacity="0.45"/>
+  <!-- Golden millet stalks in background -->
+  <g stroke="#C2740B" stroke-width="3.5" stroke-linecap="round" opacity="0.55">
+    <path d="M120 420 Q135 260 190 130"/>
+    <path d="M155 420 Q175 270 235 150"/>
+    <path d="M645 420 Q625 265 570 135"/>
+    <path d="M680 420 Q665 275 615 155"/>
+  </g>
+  <!-- Stalk heads -->
+  <ellipse cx="195" cy="122" rx="14" ry="38" transform="rotate(18 195 122)" fill="#D97706" opacity="0.7"/>
+  <ellipse cx="240" cy="144" rx="13" ry="34" transform="rotate(20 240 144)" fill="#E09214" opacity="0.7"/>
+  <ellipse cx="565" cy="128" rx="14" ry="38" transform="rotate(-18 565 128)" fill="#D97706" opacity="0.7"/>
+  <ellipse cx="610" cy="148" rx="13" ry="34" transform="rotate(-18 610 148)" fill="#E09214" opacity="0.7"/>
+  <!-- Wooden table -->
+  <rect x="0" y="395" width="800" height="205" fill="url(#woodCer)"/>
+  <!-- Bowl 1: Rice (white grains) -->
+  <g transform="translate(105, 290)">
+    <path d="M25 85 C25 148 70 175 130 175 C190 175 235 148 235 85 Z" fill="url(#bowlWood)"/>
+    <ellipse cx="130" cy="85" rx="105" ry="34" fill="#FDFDFB"/>
+    <path d="M35 83 Q130 35 225 83 Z" fill="#FFFFFF"/>
+    <g fill="#E5E7EB">
+      <ellipse cx="85" cy="76" rx="6" ry="2.5" transform="rotate(-15 85 76)"/>
+      <ellipse cx="115" cy="68" rx="6" ry="2.5" transform="rotate(12 115 68)"/>
+      <ellipse cx="150" cy="73" rx="6" ry="2.5" transform="rotate(-10 150 73)"/>
+      <ellipse cx="178" cy="79" rx="6" ry="2.5" transform="rotate(20 178 79)"/>
+    </g>
+  </g>
+  <!-- Bowl 2: Maize (golden kernels) -->
+  <g transform="translate(465, 290)">
+    <path d="M25 85 C25 148 70 175 130 175 C190 175 235 148 235 85 Z" fill="url(#bowlWood)"/>
+    <ellipse cx="130" cy="85" rx="105" ry="34" fill="#F5B027"/>
+    <path d="M35 83 Q130 34 225 83 Z" fill="#FBBF24"/>
+    <g fill="#D97706" opacity="0.75">
+      <circle cx="88" cy="72" r="5"/>
+      <circle cx="110" cy="63" r="5.5"/>
+      <circle cx="135" cy="68" r="5"/>
+      <circle cx="160" cy="64" r="5.5"/>
+      <circle cx="182" cy="74" r="5"/>
+      <circle cx="122" cy="78" r="5"/>
+      <circle cx="150" cy="80" r="5"/>
+    </g>
+  </g>
+  <!-- Center Burlap Sack of Millet -->
+  <g transform="translate(275, 225)">
+    <path d="M40 70 C20 120 15 215 38 255 C60 280 190 280 212 255 C235 215 230 120 210 70 Z" fill="#C49A6C"/>
+    <path d="M45 70 C50 48 200 48 205 70 C200 92 50 92 45 70 Z" fill="#A67B51"/>
+    <ellipse cx="125" cy="72" rx="76" ry="24" fill="#D8C39E"/>
+    <path d="M55 72 Q125 32 195 72 Z" fill="#E3D2B4"/>
+    <!-- Millet grains texture -->
+    <g fill="#9A7D56" opacity="0.65">
+      <circle cx="95" cy="65" r="2.5"/><circle cx="112" cy="58" r="2.5"/>
+      <circle cx="130" cy="62" r="2.5"/><circle cx="148" cy="59" r="2.5"/>
+      <circle cx="164" cy="67" r="2.5"/><circle cx="120" cy="72" r="2.5"/>
+      <circle cx="142" cy="73" r="2.5"/>
+    </g>
+  </g>
+</svg>
