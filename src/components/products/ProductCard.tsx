@@ -13,7 +13,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
         <img
           src={product.image}
           alt={`${product.name} — ${product.category}`}
-          loading="lazy"
+          decoding="async"
           className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
         />
         <span className="absolute left-3.5 top-3.5 rounded-full bg-forest-950/85 px-3 py-1 text-xs font-semibold text-white backdrop-blur-sm">

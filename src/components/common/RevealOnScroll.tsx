@@ -16,11 +16,19 @@ export const RevealOnScroll: React.FC<RevealOnScrollProps> = ({
 
   useEffect(() => {
     const el = ref.current;
-    if (!el) return;
+    if (!el) {
+      setVisible(true);
+      return;
+    }
+
+    // Fallback de sécurité pour éviter qu'un bloc reste masqué après filtrage ou défilement rapide
+    const fallbackTimer = window.setTimeout(() => {
+      setVisible(true);
+    }, 450 + delayMs);
 
     if (typeof IntersectionObserver === 'undefined') {
       setVisible(true);
-      return;
+      return () => window.clearTimeout(fallbackTimer);
     }
 
     const observer = new IntersectionObserver(
@@ -28,16 +36,20 @@ export const RevealOnScroll: React.FC<RevealOnScrollProps> = ({
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
             setVisible(true);
+            window.clearTimeout(fallbackTimer);
             observer.unobserve(entry.target);
           }
         });
       },
-      { threshold: 0.1, rootMargin: '0px 0px -40px 0px' }
+      { threshold: 0, rootMargin: '120px 0px 120px 0px' }
     );
 
     observer.observe(el);
-    return () => observer.disconnect();
-  }, []);
+    return () => {
+      window.clearTimeout(fallbackTimer);
+      observer.disconnect();
+    };
+  }, [delayMs]);
 
   return (
     <div

@@ -16,7 +16,7 @@ export const WhyChooseUs: React.FC = () => {
               <img
                 src={aboutHarvestImg}
                 alt="Producteurs agricoles sénégalais triant des récoltes fraîches"
-                loading="lazy"
+                decoding="async"
                 className="aspect-[4/3] w-full object-cover"
               />
               <div className="absolute bottom-4 left-4 right-4 rounded-2xl bg-forest-950/85 p-4 text-white backdrop-blur-md sm:bottom-6 sm:left-6 sm:right-6">

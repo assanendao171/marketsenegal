@@ -35,7 +35,7 @@ export const CategoryPreview: React.FC = () => {
                   <img
                     src={category.image}
                     alt={category.name}
-                    loading="lazy"
+                    decoding="async"
                     className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
                   />
                   <div className="absolute left-4 top-4 rounded-full bg-forest-950/80 px-3 py-1 text-xs font-semibold text-white backdrop-blur-sm">

@@ -16,7 +16,7 @@ export const HeroBanner: React.FC = () => {
           className="h-full w-full object-cover object-center"
         />
         <div
-          className="absolute inset-0 bg-gradient-to-r from-forest-950/92 via-forest-950/75 to-forest-950/35"
+          className="absolute inset-0 bg-gradient-to-r from-forest-950/90 via-forest-950/75 to-forest-950/35"
           aria-hidden="true"
         />
         <div
