@@ -1,7 +1,8 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, PhoneCall, MapPin } from 'lucide-react';
-import heroFarmImg from '../../assets/images/hero-farm.jpg';
+import { SmartImage } from '../common/SmartImage';
+import { siteMedia } from '../../data/media';
 import { companyData } from '../../data/company';
 import { siteConfig } from '../../data/siteConfig';
 
@@ -10,9 +11,10 @@ export const HeroBanner: React.FC = () => {
     <section className="relative overflow-hidden bg-forest-950 text-white">
       {/* Background photograph */}
       <div className="absolute inset-0">
-        <img
-          src={heroFarmImg}
-          alt="Terres agricoles fertiles au Sénégal au lever du soleil"
+        <SmartImage
+          src={siteMedia.homeHero.src}
+          fallbackSrc={siteMedia.homeHero.fallback}
+          alt={siteMedia.homeHero.alt}
           className="h-full w-full object-cover object-center"
         />
         <div

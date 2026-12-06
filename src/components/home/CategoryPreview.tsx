@@ -4,6 +4,7 @@ import { ArrowRight } from 'lucide-react';
 import { productCategories } from '../../data/products';
 import { SectionHeader } from '../common/SectionHeader';
 import { RevealOnScroll } from '../common/RevealOnScroll';
+import { SmartImage } from '../common/SmartImage';
 
 export const CategoryPreview: React.FC = () => {
   return (
@@ -32,10 +33,10 @@ export const CategoryPreview: React.FC = () => {
                 className="group flex h-full flex-col overflow-hidden rounded-3xl border border-forest-100 bg-white shadow-soft transition-all duration-300 hover:-translate-y-1 hover:border-forest-200 hover:shadow-elevated"
               >
                 <div className="relative aspect-[4/3] overflow-hidden bg-forest-50">
-                  <img
+                  <SmartImage
                     src={category.image}
+                    fallbackSrc={category.fallbackImage}
                     alt={category.name}
-                    decoding="async"
                     className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
                   />
                   <div className="absolute left-4 top-4 rounded-full bg-forest-950/80 px-3 py-1 text-xs font-semibold text-white backdrop-blur-sm">

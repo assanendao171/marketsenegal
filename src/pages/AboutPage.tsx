@@ -10,12 +10,12 @@ import {
   CheckCircle2,
   ArrowRight,
 } from 'lucide-react';
-import aboutHarvestImg from '../assets/images/about-harvest.jpg';
-import heroFarmImg from '../assets/images/hero-farm.jpg';
+import { siteMedia } from '../data/media';
 import { companyData } from '../data/company';
 import { SectionHeader } from '../components/common/SectionHeader';
 import { RevealOnScroll } from '../components/common/RevealOnScroll';
 import { PartnerCTA } from '../components/home/PartnerCTA';
+import { SmartImage } from '../components/common/SmartImage';
 
 const valueIcons = [Award, Users, ShieldCheck, HeartHandshake];
 
@@ -24,10 +24,11 @@ export const AboutPage: React.FC = () => {
     <>
       {/* Page Hero */}
       <section className="relative overflow-hidden bg-forest-950 py-16 text-white sm:py-24">
-        <div className="absolute inset-0 opacity-25">
-          <img
-            src={heroFarmImg}
-            alt=""
+        <div className="absolute inset-0 opacity-30">
+          <SmartImage
+            src={siteMedia.aboutHero.src}
+            fallbackSrc={siteMedia.aboutHero.fallback}
+            alt={siteMedia.aboutHero.alt}
             className="h-full w-full object-cover"
           />
         </div>
@@ -61,9 +62,10 @@ export const AboutPage: React.FC = () => {
 
             <RevealOnScroll delayMs={100} className="lg:col-span-6">
               <div className="overflow-hidden rounded-3xl shadow-elevated">
-                <img
-                  src={aboutHarvestImg}
-                  alt="Coopérative agricole au Sénégal lors du tri des récoltes"
+                <SmartImage
+                  src={siteMedia.aboutStory.src}
+                  fallbackSrc={siteMedia.aboutStory.fallback}
+                  alt={siteMedia.aboutStory.alt}
                   className="aspect-[4/3] w-full object-cover"
                 />
               </div>

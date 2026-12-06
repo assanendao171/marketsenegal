@@ -10,11 +10,11 @@ import {
   ArrowRight,
 } from 'lucide-react';
 import { servicesData, ServiceItem } from '../data/services';
-import heroFarmImg from '../assets/images/hero-farm.jpg';
-import aboutHarvestImg from '../assets/images/about-harvest.jpg';
+import { siteMedia } from '../data/media';
 import { SectionHeader } from '../components/common/SectionHeader';
 import { RevealOnScroll } from '../components/common/RevealOnScroll';
 import { PartnerCTA } from '../components/home/PartnerCTA';
+import { SmartImage } from '../components/common/SmartImage';
 
 const iconMap: Record<ServiceItem['iconName'], React.FC<{ className?: string }>> = {
   Store,
@@ -28,8 +28,13 @@ export const ServicesPage: React.FC = () => {
   return (
     <>
       <section className="relative overflow-hidden bg-forest-950 py-16 text-white sm:py-24">
-        <div className="absolute inset-0 opacity-25">
-          <img src={heroFarmImg} alt="" className="h-full w-full object-cover" />
+        <div className="absolute inset-0 opacity-30">
+          <SmartImage
+            src={siteMedia.servicesHero.src}
+            fallbackSrc={siteMedia.servicesHero.fallback}
+            alt={siteMedia.servicesHero.alt}
+            className="h-full w-full object-cover"
+          />
         </div>
         <div className="container-site relative z-10">
           <SectionHeader
@@ -97,9 +102,10 @@ export const ServicesPage: React.FC = () => {
           <RevealOnScroll className="mt-14">
             <div className="grid grid-cols-1 items-center gap-8 overflow-hidden rounded-3xl border border-forest-100 bg-white p-6 shadow-soft sm:p-10 lg:grid-cols-12">
               <div className="overflow-hidden rounded-2xl lg:col-span-5">
-                <img
-                  src={aboutHarvestImg}
-                  alt="Tri et préparation des récoltes agricoles au Sénégal"
+                <SmartImage
+                  src={siteMedia.servicesQuality.src}
+                  fallbackSrc={siteMedia.servicesQuality.fallback}
+                  alt={siteMedia.servicesQuality.alt}
                   className="aspect-[4/3] w-full object-cover"
                 />
               </div>

@@ -1,10 +1,11 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { CheckCircle2, ArrowRight } from 'lucide-react';
-import aboutHarvestImg from '../../assets/images/about-harvest.jpg';
+import { siteMedia } from '../../data/media';
 import { companyData } from '../../data/company';
 import { SectionHeader } from '../common/SectionHeader';
 import { RevealOnScroll } from '../common/RevealOnScroll';
+import { SmartImage } from '../common/SmartImage';
 
 export const WhyChooseUs: React.FC = () => {
   return (
@@ -13,10 +14,10 @@ export const WhyChooseUs: React.FC = () => {
         <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12">
           <RevealOnScroll className="lg:col-span-6">
             <div className="relative overflow-hidden rounded-3xl shadow-elevated">
-              <img
-                src={aboutHarvestImg}
-                alt="Producteurs agricoles sénégalais triant des récoltes fraîches"
-                decoding="async"
+              <SmartImage
+                src={siteMedia.whyChooseUs.src}
+                fallbackSrc={siteMedia.whyChooseUs.fallback}
+                alt={siteMedia.whyChooseUs.alt}
                 className="aspect-[4/3] w-full object-cover"
               />
               <div className="absolute bottom-4 left-4 right-4 rounded-2xl bg-forest-950/85 p-4 text-white backdrop-blur-md sm:bottom-6 sm:left-6 sm:right-6">

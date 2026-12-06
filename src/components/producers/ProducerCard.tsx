@@ -1,6 +1,7 @@
 import React from 'react';
 import { MapPin, Sprout } from 'lucide-react';
 import { ProducerProfile } from '../../data/producers';
+import { SmartImage } from '../common/SmartImage';
 
 interface ProducerCardProps {
   producer: ProducerProfile;
@@ -10,10 +11,10 @@ export const ProducerCard: React.FC<ProducerCardProps> = ({ producer }) => {
   return (
     <article className="group flex h-full flex-col overflow-hidden rounded-3xl border border-forest-100 bg-white shadow-soft transition-all duration-300 hover:-translate-y-1 hover:border-forest-200 hover:shadow-elevated">
       <div className="relative aspect-[4/3] overflow-hidden bg-forest-50">
-        <img
+        <SmartImage
           src={producer.image}
+          fallbackSrc={producer.fallbackImage}
           alt={producer.name}
-          decoding="async"
           className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
         />
         <div className="absolute left-3.5 top-3.5 flex flex-wrap gap-2">

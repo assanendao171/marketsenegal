@@ -1,18 +1,24 @@
 import React from 'react';
 import { producersData, producersDisclaimer } from '../data/producers';
-import heroFarmImg from '../assets/images/hero-farm.jpg';
+import { siteMedia } from '../data/media';
 import { SectionHeader } from '../components/common/SectionHeader';
 import { DisclaimerBadge } from '../components/common/DisclaimerBadge';
 import { ProducerCard } from '../components/producers/ProducerCard';
 import { RevealOnScroll } from '../components/common/RevealOnScroll';
 import { PartnerCTA } from '../components/home/PartnerCTA';
+import { SmartImage } from '../components/common/SmartImage';
 
 export const ProducersPage: React.FC = () => {
   return (
     <>
       <section className="relative overflow-hidden bg-forest-950 py-16 text-white sm:py-24">
-        <div className="absolute inset-0 opacity-25">
-          <img src={heroFarmImg} alt="" className="h-full w-full object-cover" />
+        <div className="absolute inset-0 opacity-30">
+          <SmartImage
+            src={siteMedia.producersHero.src}
+            fallbackSrc={siteMedia.producersHero.fallback}
+            alt={siteMedia.producersHero.alt}
+            className="h-full w-full object-cover"
+          />
         </div>
         <div className="container-site relative z-10">
           <SectionHeader

@@ -6,11 +6,12 @@ import {
   productCategories,
   ProductCategory,
 } from '../data/products';
-import heroFarmImg from '../assets/images/hero-farm.jpg';
+import { siteMedia } from '../data/media';
 import { SectionHeader } from '../components/common/SectionHeader';
 import { DisclaimerBadge } from '../components/common/DisclaimerBadge';
 import { ProductCard } from '../components/products/ProductCard';
 import { RevealOnScroll } from '../components/common/RevealOnScroll';
+import { SmartImage } from '../components/common/SmartImage';
 
 type FilterOption = 'Toutes' | ProductCategory;
 
@@ -64,8 +65,13 @@ export const ProductsPage: React.FC = () => {
     <>
       {/* Hero */}
       <section className="relative overflow-hidden bg-forest-950 py-16 text-white sm:py-24">
-        <div className="absolute inset-0 opacity-25">
-          <img src={heroFarmImg} alt="" className="h-full w-full object-cover" />
+        <div className="absolute inset-0 opacity-30">
+          <SmartImage
+            src={siteMedia.productsHero.src}
+            fallbackSrc={siteMedia.productsHero.fallback}
+            alt={siteMedia.productsHero.alt}
+            className="h-full w-full object-cover"
+          />
         </div>
         <div className="container-site relative z-10">
           <SectionHeader

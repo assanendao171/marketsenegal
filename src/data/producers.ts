@@ -1,7 +1,7 @@
 import producerNiayesImg from '../assets/images/producer-niayes.jpg';
-import producerCasamanceImg from '../assets/images/producer-casamance.svg';
-import producerValleeImg from '../assets/images/producer-vallee.svg';
 import aboutHarvestImg from '../assets/images/about-harvest.jpg';
+import heroFarmImg from '../assets/images/hero-farm.jpg';
+import catTransformesImg from '../assets/images/cat-transformes.jpg';
 
 export interface ProducerProfile {
   id: string;
@@ -13,6 +13,7 @@ export interface ProducerProfile {
   description: string;
   practices: string;
   image: string;
+  fallbackImage: string;
   isExample: true;
 }
 
@@ -31,6 +32,7 @@ export const producersData: ProducerProfile[] = [
       'Exploitation familiale structurée autour de cultures maraîchères de plein champ, privilégiant la rotation des parcelles et une récolte matinale pour préserver la fraîcheur des légumes.',
     practices: 'Irrigation raisonnée, tri manuel à la récolte et mise en cagettes aérées.',
     image: producerNiayesImg,
+    fallbackImage: producerNiayesImg,
     isExample: true,
   },
   {
@@ -43,7 +45,9 @@ export const producersData: ProducerProfile[] = [
     description:
       'Réseau de producteurs et de transformatrices valorisant les vergers traditionnels du Sud du Sénégal, avec une attention particulière portée à la maturité des fruits avant cueillette.',
     practices: 'Cueillette sélective, calibrage par lots et valorisation des écarts en jus.',
-    image: producerCasamanceImg,
+    image:
+      'https://images.unsplash.com/photo-1761839258671-6495fdc188b3?auto=format&fit=crop&w=1000&q=80',
+    fallbackImage: aboutHarvestImg,
     isExample: true,
   },
   {
@@ -56,7 +60,9 @@ export const producersData: ProducerProfile[] = [
     description:
       'Regroupement d’exploitants engagés dans la promotion des céréales locales de qualité, du séchage soigné des grains jusqu’au conditionnement en lots homogènes.',
     practices: 'Maîtrise du taux d’humidité, nettoyage mécanique et traçabilité par parcelle.',
-    image: producerValleeImg,
+    image:
+      'https://images.unsplash.com/photo-1746106400271-9e268cfc7cf4?auto=format&fit=crop&w=1000&q=80',
+    fallbackImage: heroFarmImg,
     isExample: true,
   },
   {
@@ -69,7 +75,9 @@ export const producersData: ProducerProfile[] = [
     description:
       'Initiative dédiée à la production avicole suivie et à la transformation artisanale de matières premières sénégalaises dans le respect des règles d’hygiène.',
     practices: 'Contrôle qualité régulier, conditionnement propre et circuits courts.',
-    image: aboutHarvestImg,
+    image:
+      'https://images.unsplash.com/photo-1781785202024-bbc831bb46dc?auto=format&fit=crop&w=1000&q=80',
+    fallbackImage: catTransformesImg,
     isExample: true,
   },
 ];

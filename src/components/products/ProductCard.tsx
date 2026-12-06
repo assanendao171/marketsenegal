@@ -1,6 +1,7 @@
 import React from 'react';
 import { MapPin } from 'lucide-react';
 import { ProductItem } from '../../data/products';
+import { SmartImage } from '../common/SmartImage';
 
 interface ProductCardProps {
   product: ProductItem;
@@ -10,10 +11,10 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
   return (
     <article className="group flex h-full flex-col overflow-hidden rounded-3xl border border-forest-100 bg-white shadow-soft transition-all duration-300 hover:-translate-y-1 hover:border-forest-200 hover:shadow-elevated">
       <div className="relative aspect-[4/3] overflow-hidden bg-forest-50">
-        <img
+        <SmartImage
           src={product.image}
+          fallbackSrc={product.fallbackImage}
           alt={`${product.name} — ${product.category}`}
-          loading="lazy"
           className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
         />
         <span className="absolute left-3.5 top-3.5 rounded-full bg-forest-950/85 px-3 py-1 text-xs font-semibold text-white backdrop-blur-sm">
